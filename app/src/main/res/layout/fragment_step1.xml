@@ -8,7 +8,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Step 1: Basic Information"
+        android:text="Full Name"
         android:textSize="20sp" />
 
     <EditText
@@ -17,11 +17,83 @@
         android:layout_height="wrap_content"
         android:hint="Full Name" />
 
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nomor telepon"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/etTelepon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="No telepon" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gaji"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/etGaji"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="500000" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Cicilan"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/etTotalCicilan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="0" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Plafon yang Diajukan"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/etPlafon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="10000" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tujuan Pinjaman"
+        android:textSize="20sp" />
+
+    <Spinner
+        android:id="@+id/spTujuanDana"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/tujuan_pinjaman"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Riwayat Pembayaran"
+        android:textSize="20sp" />
+
+    <Spinner
+        android:id="@+id/spRiwayatPembayaran"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/riwayat_pembayaran"/>
+
     <Button
         android:id="@+id/btnNext"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
-        android:text="Next" />
+        android:text="LANJUT KE VERIF DOC" />
 
 </LinearLayout>

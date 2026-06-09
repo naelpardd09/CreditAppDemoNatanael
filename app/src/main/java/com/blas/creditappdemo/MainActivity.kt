@@ -9,6 +9,8 @@ import androidx.navigation.fragment.NavHostFragment
 import androidx.navigation.ui.setupWithNavController
 import com.blas.creditappdemo.databinding.ActivityMainBinding
 import dagger.hilt.android.AndroidEntryPoint
+import android.widget.Spinner
+import android.widget.ArrayAdapter
 
 @AndroidEntryPoint
 class MainActivity : AppCompatActivity() {

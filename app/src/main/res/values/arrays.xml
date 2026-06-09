@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name ="tujuan_pinjaman">
+        <item>Judi</item>
+        <item>Investasi Bodong</item>
+        <item>Depo</item>
+    </string-array>
+
+    <string-array name ="riwayat_pembayaran">
+        <item>Baik - gapernah awak telbay 30 hari</item>
+        <item>Pening - telbay sikit aaa 60 hari</item>
+        <item>Kaco wak - telbay menuju galbay >60 hari</item>
+    </string-array>
+</resources>
+
